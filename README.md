@@ -62,8 +62,8 @@
           <div>Netlify</div>
       </td>
       <td style="background: #232F3E" width="150" align="center">
-          <div><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/heroku.svg" width="30" alt="Heroku" style="vertical-align:center; margin:4px"/></div>          
-          <div>Heroku</div>
+          <div><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.39.0/icons/claude.svg" width="30" alt="Claude" style="vertical-align:center; margin:4px"/></div>          
+          <div>Claude</div>
       </td>
       <td style="background: #232F3E" width="150" align="center">
           <div><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/linux.svg" width="30" alt="Linux" style="vertical-align:center; margin:4px"/></div>
