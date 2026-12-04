@@ -15,9 +15,9 @@
           <div><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/css3.svg" width="30" alt="CSS 3" style="vertical-align:center; margin:4px"/></div>
           <div>CSS 3</div>
       </td>
-      <td style="background: #563D7C" width="150" align="center">
-          <div><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/bootstrap.svg" width="30" alt="Bootstrap" style="vertical-align:center; margin:4px"/></div>
-          <div>Bootstrap</div>
+      <td style="background: #06B6D4" width="150" align="center">
+          <div><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/tailwindcss.svg" width="30" alt="Tailwind CSS" style="vertical-align:center; margin:4px"/></div>
+          <div>Tailwind CSS</div>
       </td>
   </tr>
   <tr>
@@ -40,8 +40,8 @@
   </tr>
   <tr>
       <td style="background: #232F3E" width="150" align="center">
-          <div><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/mongodb.svg" width="30" alt="Mongo DB" style="vertical-align:center; margin:4px"/></div>          
-          <div>Mongo DB</div>
+          <div><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/oracle.svg" width="30" alt="Oracle" style="vertical-align:center; margin:4px"/></div>          
+          <div>Oracle</div>
       </td>
       <td style="background: #232F3E" width="150" align="center">
           <div><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/microsoftsqlserver.svg" width="30" alt="SQL Server" style="vertical-align:center; margin:4px"/></div>          
